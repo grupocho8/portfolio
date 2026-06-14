@@ -17,3 +17,6 @@ Lee y aplica estrictamente las reglas de diseño y animación definidas en el ar
 - `@.gemini/skills/apple-performance.md`
 - `@.gemini/skills/apple-data-viz.md`
 - `@.gemini/skills/modular-architecture.md`
+- `@.gemini/skills/aesthetic-background.md`
+- `@.gemini/skills/professional-motion.md`
+- `@.gemini/skills/floating-symbols-background.md`
